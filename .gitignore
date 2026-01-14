@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+debug_*.py
+test_*.py
+.streamlit/
